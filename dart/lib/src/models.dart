@@ -67,6 +67,8 @@ class DomainavailabilityData {
   bool? isParked;
   bool? isForSale;
   dynamic parkingService;
+  String? registrableDomain;
+  bool? isSubdomain;
 
   DomainavailabilityData({
     this.domain,
@@ -80,6 +82,8 @@ class DomainavailabilityData {
     this.isParked,
     this.isForSale,
     this.parkingService,
+    this.registrableDomain,
+    this.isSubdomain,
   });
 
   factory DomainavailabilityData.fromJson(Map<String, dynamic> json) => DomainavailabilityData(
@@ -94,6 +98,8 @@ class DomainavailabilityData {
       isParked: json['isParked'],
       isForSale: json['isForSale'],
       parkingService: json['parkingService'],
+      registrableDomain: json['registrableDomain'],
+      isSubdomain: json['isSubdomain'],
     );
 }
 
@@ -101,17 +107,23 @@ class DomainavailabilityDataOwner {
   String? registrar;
   String? createdDate;
   String? expiryDate;
+  String? createdDateISO;
+  String? expiryDateISO;
 
   DomainavailabilityDataOwner({
     this.registrar,
     this.createdDate,
     this.expiryDate,
+    this.createdDateISO,
+    this.expiryDateISO,
   });
 
   factory DomainavailabilityDataOwner.fromJson(Map<String, dynamic> json) => DomainavailabilityDataOwner(
       registrar: json['registrar'],
       createdDate: json['createdDate'],
       expiryDate: json['expiryDate'],
+      createdDateISO: json['createdDateISO'],
+      expiryDateISO: json['expiryDateISO'],
     );
 }
 
