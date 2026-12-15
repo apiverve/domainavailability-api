@@ -64,6 +64,12 @@ namespace APIVerve.API.DomainAvailability
 
         [JsonProperty("parkingService")]
         public object ParkingService { get; set; }
+
+        [JsonProperty("registrableDomain")]
+        public string RegistrableDomain { get; set; }
+
+        [JsonProperty("isSubdomain")]
+        public bool? IsSubdomain { get; set; }
     }
 
     public partial class Owner
@@ -76,6 +82,12 @@ namespace APIVerve.API.DomainAvailability
 
         [JsonProperty("expiryDate")]
         public DateTimeOffset? ExpiryDate { get; set; }
+
+        [JsonProperty("createdDateISO")]
+        public DateTimeOffset? CreatedDateIso { get; set; }
+
+        [JsonProperty("expiryDateISO")]
+        public DateTimeOffset? ExpiryDateIso { get; set; }
     }
 
     public partial class Pricing

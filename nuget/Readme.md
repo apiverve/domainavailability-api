@@ -371,28 +371,30 @@ using (var apiClient = new DomainAvailabilityAPIClient("[YOUR_API_KEY]"))
     "owner": {
       "registrar": "GoDaddy.com, LLC",
       "createdDate": "1996-02-22T05:00:00Z",
-      "expiryDate": "2029-02-23T05:00:00Z"
+      "expiryDate": "2029-02-23T05:00:00Z",
+      "createdDateISO": "1996-02-22T05:00:00Z",
+      "expiryDateISO": "2029-02-23T05:00:00Z"
     },
     "source": "rdap",
     "pricing": {
       "tld": "com",
       "currency": "USD",
       "registration": {
-        "low": 11.08,
-        "high": 11.25
+        "low": 11.81,
+        "high": 12.03
       },
       "renewal": {
-        "low": 11.08,
-        "high": 11.25
+        "low": 11.81,
+        "high": 12.03
       },
       "transfer": {
-        "low": 11.08,
-        "high": 11.25
+        "low": 11.81,
+        "high": 12.03
       },
       "sources": 2,
       "premiumLikely": null,
       "premiumReason": null,
-      "updatedAt": "2026-10-18T10:00:00.000Z"
+      "updatedAt": "2026-12-09T16:00:52.758Z"
     },
     "lifecycle": "registered",
     "eppStatus": [
@@ -409,7 +411,9 @@ using (var apiClient = new DomainAvailabilityAPIClient("[YOUR_API_KEY]"))
     ],
     "isParked": false,
     "isForSale": false,
-    "parkingService": null
+    "parkingService": null,
+    "registrableDomain": "myspace.com",
+    "isSubdomain": false
   }
 }
 ```
