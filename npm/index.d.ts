@@ -25,23 +25,27 @@ declare module '@apiverve/domainavailability' {
 
 
   interface DomainAvailabilityData {
-      domain:         null | string;
-      available:      boolean | null;
-      owner:          Owner;
-      source:         null | string;
-      pricing:        Pricing;
-      lifecycle:      null | string;
-      eppStatus:      (null | string)[];
-      nameservers:    (null | string)[];
-      isParked:       boolean | null;
-      isForSale:      boolean | null;
-      parkingService: null;
+      domain:            null | string;
+      available:         boolean | null;
+      owner:             Owner;
+      source:            null | string;
+      pricing:           Pricing;
+      lifecycle:         null | string;
+      eppStatus:         (null | string)[];
+      nameservers:       (null | string)[];
+      isParked:          boolean | null;
+      isForSale:         boolean | null;
+      parkingService:    null;
+      registrableDomain: null | string;
+      isSubdomain:       boolean | null;
   }
   
   interface Owner {
-      registrar:   null | string;
-      createdDate: Date | null;
-      expiryDate:  Date | null;
+      registrar:      null | string;
+      createdDate:    Date | null;
+      expiryDate:     Date | null;
+      createdDateISO: Date | null;
+      expiryDateISO:  Date | null;
   }
   
   interface Pricing {
